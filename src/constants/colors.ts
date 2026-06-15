@@ -1,0 +1,28 @@
+export const Colors = {
+  primary: "#FF6B00",
+  primaryLight: "#FFB347",
+  primaryDark: "#CC5500",
+  secondary: "#FFD700",
+  background: "#FFFDF9",
+  surface: "#FFF3E0",
+  surfaceElevated: "#FFFFFF",
+  text: "#1A0A00",
+  textSecondary: "#6B4C2A",
+  textMuted: "#A0856A",
+  border: "#F0DCC8",
+  borderStrong: "#D4A875",
+  success: "#2D7A3A",
+  danger: "#C0392B",
+  warning: "#E67E22",
+  info: "#2471A3",
+  white: "#FFFFFF",
+  black: "#000000",
+  overlay: "rgba(26, 10, 0, 0.5)",
+  tabBar: "#FFFFFF",
+  tabBarActive: "#FF6B00",
+  tabBarInactive: "#A0856A",
+  card: "#FFFFFF",
+  shadow: "rgba(255, 107, 0, 0.12)",
+};
+
+export type ColorKey = keyof typeof Colors;

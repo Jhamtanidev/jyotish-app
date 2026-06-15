@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="bg" cx="40%" cy="35%" r="80%">
+      <stop offset="0%"  stop-color="#FF9942" />
+      <stop offset="55%" stop-color="#FF6B00" />
+      <stop offset="100%" stop-color="#5C1900" />
+    </radialGradient>
+    <radialGradient id="sunGrad" cx="50%" cy="40%" r="60%">
+      <stop offset="0%"  stop-color="#FFF3C0" />
+      <stop offset="100%" stop-color="#FFB347" />
+    </radialGradient>
+    <radialGradient id="moonGrad" cx="30%" cy="30%" r="80%">
+      <stop offset="0%"  stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F8E6BC" />
+    </radialGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="220" fill="url(#bg)" />
+  
+    <g fill="#FFE9B0" opacity="0.55"><circle cx="512.00" cy="72.00" r="11" /><circle cx="732.00" cy="130.95" r="11" /><circle cx="893.05" cy="292.00" r="11" /><circle cx="952.00" cy="512.00" r="11" /><circle cx="893.05" cy="732.00" r="11" /><circle cx="732.00" cy="893.05" r="11" /><circle cx="512.00" cy="952.00" r="11" /><circle cx="292.00" cy="893.05" r="11" /><circle cx="130.95" cy="732.00" r="11" /><circle cx="72.00" cy="512.00" r="11" /><circle cx="130.95" cy="292.00" r="11" /><circle cx="292.00" cy="130.95" r="11" /></g>
+    <g fill="#FFE9B0" opacity="0.85"><g transform="translate(512,512) rotate(0)">
+      <path d="M -14 -240 L 0 -340 L 14 -240 Z" />
+    </g><g transform="translate(512,512) rotate(30)">
+      <path d="M -14 -240 L 0 -340 L 14 -240 Z" />
+    </g><g transform="translate(512,512) rotate(60)">
+      <path d="M -14 -240 L 0 -340 L 14 -240 Z" />
+    </g><g transform="translate(512,512) rotate(90)">
+      <path d="M -14 -240 L 0 -340 L 14 -240 Z" />
+    </g><g transform="translate(512,512) rotate(120)">
+      <path d="M -14 -240 L 0 -340 L 14 -240 Z" />
+    </g><g transform="translate(512,512) rotate(150)">
+      <path d="M -14 -240 L 0 -340 L 14 -240 Z" />
+    </g><g transform="translate(512,512) rotate(180)">
+      <path d="M -14 -240 L 0 -340 L 14 -240 Z" />
+    </g><g transform="translate(512,512) rotate(210)">
+      <path d="M -14 -240 L 0 -340 L 14 -240 Z" />
+    </g><g transform="translate(512,512) rotate(240)">
+      <path d="M -14 -240 L 0 -340 L 14 -240 Z" />
+    </g><g transform="translate(512,512) rotate(270)">
+      <path d="M -14 -240 L 0 -340 L 14 -240 Z" />
+    </g><g transform="translate(512,512) rotate(300)">
+      <path d="M -14 -240 L 0 -340 L 14 -240 Z" />
+    </g><g transform="translate(512,512) rotate(330)">
+      <path d="M -14 -240 L 0 -340 L 14 -240 Z" />
+    </g></g>
+    <circle cx="512" cy="512" r="200" fill="url(#sunGrad)" />
+    <circle cx="512" cy="512" r="162" fill="none" stroke="#8B2500" stroke-width="3" opacity="0.4" />
+    <circle cx="512" cy="512" r="28" fill="#8B2500" />
+    <g>
+        <circle cx="782" cy="242" r="80" fill="url(#moonGrad)" />
+        <circle cx="812" cy="230" r="68" fill="url(#bg)" />
+      </g>
+  
+</svg>

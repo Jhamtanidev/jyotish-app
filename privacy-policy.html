@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy — Aapka Jyotish</title>
+  <style>
+    :root {
+      --primary: #FF6B00;
+      --primary-dark: #8B2500;
+      --bg: #FFFDF9;
+      --surface: #FFF8EE;
+      --border: #F0DCC8;
+      --text: #1A0A00;
+      --muted: #5C4633;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans",
+                   "Noto Sans Devanagari", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+    }
+    .container { max-width: 760px; margin: 0 auto; padding: 28px 22px 60px; }
+    header {
+      background: linear-gradient(135deg, #FF9942 0%, #FF6B00 60%, #B73E00 100%);
+      color: #FFF;
+      padding: 28px 22px;
+      border-radius: 16px;
+      margin-bottom: 28px;
+    }
+    header .om { font-size: 36px; line-height: 1; }
+    header h1 { font-size: 28px; margin: 6px 0 4px; letter-spacing: 0.3px; }
+    header .sub { opacity: 0.92; font-size: 14px; }
+    section { margin-bottom: 26px; }
+    h2 {
+      font-size: 18px;
+      color: var(--primary-dark);
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 4px;
+      margin: 0 0 10px;
+    }
+    p { margin: 0 0 10px; color: var(--muted); }
+    ul { padding-left: 22px; color: var(--muted); }
+    li { margin-bottom: 6px; }
+    .pill {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--primary-dark);
+      padding: 3px 10px;
+      border-radius: 14px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-right: 6px;
+    }
+    .lang-toggle {
+      text-align: right;
+      margin-bottom: 12px;
+    }
+    .lang-toggle a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      margin-left: 8px;
+    }
+    .lang-toggle a:hover { text-decoration: underline; }
+    .highlight {
+      background: var(--surface);
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 10px;
+      color: var(--text);
+      font-weight: 500;
+      margin-bottom: 22px;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px dashed var(--border);
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+    a { color: var(--primary); }
+    [lang="hi"] { display: none; }
+    body.lang-hi [lang="hi"] { display: block; }
+    body.lang-hi [lang="en"] { display: none; }
+    code { background: #FFE9C4; padding: 1px 6px; border-radius: 4px; font-size: 92%; }
+  </style>
+</head>
+<body class="lang-en">
+  <div class="container">
+
+    <div class="lang-toggle">
+      <a href="#" onclick="document.body.classList.remove('lang-hi'); return false;">English</a> ·
+      <a href="#" onclick="document.body.classList.add('lang-hi'); return false;">हिंदी</a>
+    </div>
+
+    <header>
+      <div class="om">🕉️</div>
+      <h1>Aapka Jyotish · आपका ज्योतिष</h1>
+      <div class="sub" lang="en">Privacy Policy · Effective 13 June 2026</div>
+      <div class="sub" lang="hi">गोपनीयता नीति · प्रभावी 13 जून 2026</div>
+    </header>
+
+    <div class="highlight" lang="en">
+      Aapka Jyotish is offline-first. Your birth details never leave this device.
+      We collect nothing, sell nothing, and track nothing.
+    </div>
+    <div class="highlight" lang="hi">
+      आपका ज्योतिष ऑफ़लाइन-प्रथम है। आपका जन्म विवरण इस डिवाइस से कभी बाहर नहीं जाता।
+      हम कुछ इकट्ठा नहीं करते, बेचते नहीं, ट्रैक नहीं करते।
+    </div>
+
+    <!-- ──────────── EN ──────────── -->
+    <section lang="en">
+      <h2>What we collect</h2>
+      <p>The short answer: <strong>nothing</strong> that ever leaves your phone.</p>
+      <ul>
+        <li>Your name, date, time, and place of birth live only in this device's local storage.</li>
+        <li>We use no analytics, no trackers, no ad SDKs, no crash reporters.</li>
+        <li>There is no account — no login, no password.</li>
+      </ul>
+    </section>
+
+    <section lang="en">
+      <h2>The only network call</h2>
+      <p>
+        The entire app makes exactly one outbound HTTPS request: when you type a city
+        name, we send that text to Open-Meteo's public geocoding service to look up
+        the latitude and longitude.
+      </p>
+      <ul>
+        <li>Only the typed query is sent — no identity, no birth data.</li>
+        <li>No API keys are involved.</li>
+        <li>The call is timed out at 8 seconds and the response shape is validated.</li>
+      </ul>
+    </section>
+
+    <section lang="en">
+      <h2>Location permission</h2>
+      <p>Panchang and Lagna calculations depend on sunrise/sunset at your current city. So the app asks for location once.</p>
+      <ul>
+        <li><strong>"When in use" only</strong> — never in the background.</li>
+        <li><strong>Coarse accuracy</strong> only — not fine GPS.</li>
+        <li>Your location never leaves this device.</li>
+        <li>If you deny the permission, we fall back to Delhi.</li>
+      </ul>
+    </section>
+
+    <section lang="en">
+      <h2>How to delete your data</h2>
+      <ul>
+        <li>Tap the trash icon next to any saved kundli in the "Saved" tab.</li>
+        <li>Uninstalling the app removes all local data automatically.</li>
+      </ul>
+    </section>
+
+    <section lang="en">
+      <h2>Children's privacy</h2>
+      <p>
+        The app does not target any specific age group and does not knowingly collect
+        data from children under 13. Since we send nothing to a server, the question
+        of child data collection does not really arise.
+      </p>
+    </section>
+
+    <section lang="en">
+      <h2>Future changes</h2>
+      <p>
+        If we ever add a sync or cloud-backup feature, birth data will travel only
+        over TLS and live at rest only in encrypted storage. This policy will be
+        updated before any such feature ships.
+      </p>
+    </section>
+
+    <section lang="en">
+      <h2>Contact</h2>
+      <p>For feedback or questions, write to:
+        <a href="mailto:support@aapkajyotish.app">support@aapkajyotish.app</a>
+      </p>
+    </section>
+
+    <!-- ──────────── HI ──────────── -->
+    <section lang="hi">
+      <h2>हम क्या एकत्र करते हैं</h2>
+      <p>संक्षेप में: <strong>कुछ नहीं</strong> जो आपके फ़ोन से बाहर जाए।</p>
+      <ul>
+        <li>आपका नाम, जन्म तिथि, समय और स्थान केवल आपके डिवाइस की लोकल स्टोरेज में रहते हैं।</li>
+        <li>हम कोई एनालिटिक्स, ट्रैकर, विज्ञापन-SDK या क्रैश-रिपोर्टर इस्तेमाल नहीं करते।</li>
+        <li>हम कोई अकाउंट नहीं बनवाते — कोई लॉगिन नहीं, कोई पासवर्ड नहीं।</li>
+      </ul>
+    </section>
+
+    <section lang="hi">
+      <h2>एकमात्र नेटवर्क अनुरोध</h2>
+      <p>
+        पूरे ऐप में केवल एक बाहरी HTTPS कॉल है: जब आप किसी शहर का नाम टाइप करते हैं, तो
+        उसे Open-Meteo की सार्वजनिक geocoding सेवा पर भेजा जाता है ताकि अक्षांश-देशांतर मिल सके।
+      </p>
+      <ul>
+        <li>केवल आपका टाइप किया हुआ शब्द जाता है — कोई पहचान, कोई जन्म डेटा नहीं।</li>
+        <li>कोई API key नहीं।</li>
+        <li>कॉल पर 8 सेकंड का timeout है और response की संरचना पहले जाँची जाती है।</li>
+      </ul>
+    </section>
+
+    <section lang="hi">
+      <h2>स्थान (Location) अनुमति</h2>
+      <p>पंचांग और लग्न की गणना आपके वर्तमान शहर के सूर्योदय-सूर्यास्त पर निर्भर करती है।</p>
+      <ul>
+        <li><strong>केवल "उपयोग के समय"</strong> — पृष्ठभूमि में नहीं।</li>
+        <li><strong>केवल coarse (मोटी)</strong> सटीकता — सटीक GPS नहीं।</li>
+        <li>स्थान कभी भी डिवाइस से बाहर नहीं भेजा जाता।</li>
+        <li>अनुमति देने से इनकार करने पर हम दिल्ली को डिफ़ॉल्ट मान लेते हैं।</li>
+      </ul>
+    </section>
+
+    <section lang="hi">
+      <h2>डेटा कैसे हटाएँ</h2>
+      <ul>
+        <li>"मेरी कुंडलियाँ" टैब से किसी भी सहेजी कुंडली के बगल कूड़ेदान आइकन को दबाएँ।</li>
+        <li>ऐप अनइंस्टॉल करने पर सब लोकल डेटा अपने आप हट जाता है।</li>
+      </ul>
+    </section>
+
+    <section lang="hi">
+      <h2>बच्चों की गोपनीयता</h2>
+      <p>
+        ऐप किसी विशेष उम्र को लक्षित नहीं करता और न ही जानबूझकर 13 वर्ष से कम बच्चों
+        का कोई डेटा एकत्र करता है। चूँकि हम कुछ भी सर्वर पर नहीं भेजते, बच्चों की
+        जानकारी का प्रश्न ही नहीं उठता।
+      </p>
+    </section>
+
+    <section lang="hi">
+      <h2>भविष्य के बदलाव</h2>
+      <p>
+        यदि कभी हम सिंक या क्लाउड-बैकअप जोड़ें तो जन्म डेटा को एन्क्रिप्टेड स्टोरेज में और
+        TLS के ज़रिए ही भेजा जाएगा, और इस नीति को पहले से अपडेट किया जाएगा।
+      </p>
+    </section>
+
+    <section lang="hi">
+      <h2>संपर्क</h2>
+      <p>प्रतिक्रिया या प्रश्न के लिए:
+        <a href="mailto:support@aapkajyotish.app">support@aapkajyotish.app</a>
+      </p>
+    </section>
+
+    <footer>
+      <span class="pill">No tracking</span>
+      <span class="pill">No analytics</span>
+      <span class="pill">No accounts</span><br/><br/>
+      © Aapka Jyotish &nbsp;·&nbsp; aapkajyotish.app
+    </footer>
+
+  </div>
+
+  <script>
+    // Auto-pick Hindi when the browser's language starts with "hi"
+    if ((navigator.language || "").toLowerCase().startsWith("hi")) {
+      document.body.classList.add("lang-hi");
+    }
+  </script>
+</body>
+</html>

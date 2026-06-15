@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"  stop-color="#FF9942"/>
+      <stop offset="60%" stop-color="#FF6B00"/>
+      <stop offset="100%" stop-color="#7A1F00"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="40%" r="60%">
+      <stop offset="0%"  stop-color="#FFF3C0"/>
+      <stop offset="100%" stop-color="#FFB347"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="30%" cy="30%" r="80%">
+      <stop offset="0%"  stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8E6BC"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1024" height="500" fill="url(#bg)"/>
+
+  <!-- soft sun-glow on the right -->
+  <g transform="translate(820,250)" opacity="0.95">
+    
+    <g fill="#FFE9B0" opacity="0.55"><circle cx="0.00" cy="-230.00" r="11"/><circle cx="115.00" cy="-199.19" r="11"/><circle cx="199.19" cy="-115.00" r="11"/><circle cx="230.00" cy="0.00" r="11"/><circle cx="199.19" cy="115.00" r="11"/><circle cx="115.00" cy="199.19" r="11"/><circle cx="0.00" cy="230.00" r="11"/><circle cx="-115.00" cy="199.19" r="11"/><circle cx="-199.19" cy="115.00" r="11"/><circle cx="-230.00" cy="0.00" r="11"/><circle cx="-199.19" cy="-115.00" r="11"/><circle cx="-115.00" cy="-199.19" r="11"/></g>
+    <g fill="#FFE9B0" opacity="0.85"><g transform="translate(0,0) rotate(0)">
+      <path d="M -14 -140 L 0 -200 L 14 -140 Z"/>
+    </g><g transform="translate(0,0) rotate(30)">
+      <path d="M -14 -140 L 0 -200 L 14 -140 Z"/>
+    </g><g transform="translate(0,0) rotate(60)">
+      <path d="M -14 -140 L 0 -200 L 14 -140 Z"/>
+    </g><g transform="translate(0,0) rotate(90)">
+      <path d="M -14 -140 L 0 -200 L 14 -140 Z"/>
+    </g><g transform="translate(0,0) rotate(120)">
+      <path d="M -14 -140 L 0 -200 L 14 -140 Z"/>
+    </g><g transform="translate(0,0) rotate(150)">
+      <path d="M -14 -140 L 0 -200 L 14 -140 Z"/>
+    </g><g transform="translate(0,0) rotate(180)">
+      <path d="M -14 -140 L 0 -200 L 14 -140 Z"/>
+    </g><g transform="translate(0,0) rotate(210)">
+      <path d="M -14 -140 L 0 -200 L 14 -140 Z"/>
+    </g><g transform="translate(0,0) rotate(240)">
+      <path d="M -14 -140 L 0 -200 L 14 -140 Z"/>
+    </g><g transform="translate(0,0) rotate(270)">
+      <path d="M -14 -140 L 0 -200 L 14 -140 Z"/>
+    </g><g transform="translate(0,0) rotate(300)">
+      <path d="M -14 -140 L 0 -200 L 14 -140 Z"/>
+    </g><g transform="translate(0,0) rotate(330)">
+      <path d="M -14 -140 L 0 -200 L 14 -140 Z"/>
+    </g></g>
+    <circle cx="0" cy="0" r="120" fill="url(#sun)"/>
+    <circle cx="0" cy="0" r="82" fill="none" stroke="#8B2500" stroke-width="3" opacity="0.4"/>
+    <circle cx="0" cy="0" r="28" fill="#8B2500"/>
+    <g>
+        <circle cx="140" cy="-130" r="80" fill="url(#moon)"/>
+        <circle cx="170" cy="-142" r="68" fill="url(#bg)"/>
+      </g>
+  </g>
+
+  <!-- left text block -->
+  <g transform="translate(60,160)">
+    <text x="0" y="0"   fill="#FFFFFF" font-family='"Nirmala UI", "Mangal", "Noto Sans Devanagari", "Sanskrit Text", serif' font-size="76" font-weight="800">आपका ज्योतिष</text>
+    <text x="0" y="68"  fill="#FFE9B0" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="38" font-weight="600" opacity="0.95">Aapka Jyotish</text>
+    <text x="0" y="160" fill="#FFFFFF" font-family='"Nirmala UI", "Mangal", "Noto Sans Devanagari", "Sanskrit Text", serif' font-size="30" font-weight="500" opacity="0.95">कुंडली &#8226; राशिफल &#8226; पंचांग &#8226; मिलान</text>
+    <text x="0" y="210" fill="#FFE9B0" font-family='"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="22" opacity="0.85">Kundli &#8226; Rashifal &#8226; Panchang &#8226; Match</text>
+  </g>
+</svg>

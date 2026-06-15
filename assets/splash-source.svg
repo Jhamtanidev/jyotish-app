@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="sunGrad" cx="50%" cy="40%" r="60%">
+      <stop offset="0%"  stop-color="#FFE9B0" />
+      <stop offset="100%" stop-color="#FF6B00" />
+    </radialGradient>
+  </defs>
+  
+    
+    <g fill="#FFE9B0" opacity="0.85"><g transform="translate(512,512) rotate(0)">
+      <path d="M -14 -108 L 0 -153 L 14 -108 Z" />
+    </g><g transform="translate(512,512) rotate(30)">
+      <path d="M -14 -108 L 0 -153 L 14 -108 Z" />
+    </g><g transform="translate(512,512) rotate(60)">
+      <path d="M -14 -108 L 0 -153 L 14 -108 Z" />
+    </g><g transform="translate(512,512) rotate(90)">
+      <path d="M -14 -108 L 0 -153 L 14 -108 Z" />
+    </g><g transform="translate(512,512) rotate(120)">
+      <path d="M -14 -108 L 0 -153 L 14 -108 Z" />
+    </g><g transform="translate(512,512) rotate(150)">
+      <path d="M -14 -108 L 0 -153 L 14 -108 Z" />
+    </g><g transform="translate(512,512) rotate(180)">
+      <path d="M -14 -108 L 0 -153 L 14 -108 Z" />
+    </g><g transform="translate(512,512) rotate(210)">
+      <path d="M -14 -108 L 0 -153 L 14 -108 Z" />
+    </g><g transform="translate(512,512) rotate(240)">
+      <path d="M -14 -108 L 0 -153 L 14 -108 Z" />
+    </g><g transform="translate(512,512) rotate(270)">
+      <path d="M -14 -108 L 0 -153 L 14 -108 Z" />
+    </g><g transform="translate(512,512) rotate(300)">
+      <path d="M -14 -108 L 0 -153 L 14 -108 Z" />
+    </g><g transform="translate(512,512) rotate(330)">
+      <path d="M -14 -108 L 0 -153 L 14 -108 Z" />
+    </g></g>
+    <circle cx="512" cy="512" r="90" fill="url(#sunGrad)" />
+    <circle cx="512" cy="512" r="52" fill="none" stroke="#8B2500" stroke-width="3" opacity="0.4" />
+    <circle cx="512" cy="512" r="28" fill="#8B2500" />
+    
+  
+</svg>
