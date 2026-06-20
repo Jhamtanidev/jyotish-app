@@ -1,5 +1,4 @@
-import * as Print from "expo-print";
-import * as Sharing from "expo-sharing";
+import { Platform } from "react-native";
 
 import { NAKSHATRAS as NAK_DATA } from "../data/nakshatraData";
 import { RASHIS } from "../data/rashiData";
@@ -355,6 +354,31 @@ export async function generateKundliPdf(
 ): Promise<PdfResult> {
   try {
     const html = buildHtml(chart, person, lang === "hi");
+
+    if (Platform.OS === "web") {
+      // Open the HTML in a new tab and trigger the browser print dialog.
+      // User can choose "Save as PDF" from there — same UX as native share.
+      const win = typeof window !== "undefined"
+        ? window.open("", "_blank")
+        : null;
+      if (!win) return { ok: false, error: "popup_blocked" };
+      win.document.open();
+      win.document.write(html);
+      win.document.close();
+      try {
+        win.focus();
+        win.print();
+      } catch {
+        // print() can throw if user navigates away; the tab still has the HTML.
+      }
+      return { ok: true, uri: "about:blank", shared: false };
+    }
+
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const Print = require("expo-print") as typeof import("expo-print");
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const Sharing = require("expo-sharing") as typeof import("expo-sharing");
+
     const { uri } = await Print.printToFileAsync({ html, base64: false });
     if (!uri) return { ok: false, error: "no_uri" };
 

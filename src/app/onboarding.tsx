@@ -1,13 +1,11 @@
 import React, { useRef, useState } from "react";
 import {
   View,
-  FlatList,
   Dimensions,
   TouchableOpacity,
   SafeAreaView,
   StatusBar,
   Animated,
-  ViewToken,
 } from "react-native";
 import { useRouter } from "expo-router";
 import { Colors } from "../constants/colors";
@@ -122,6 +120,8 @@ function SlideItem({
   const fadeAnim = useRef(new Animated.Value(0)).current;
 
   React.useEffect(() => {
+    scaleAnim.setValue(0.8);
+    fadeAnim.setValue(0);
     Animated.parallel([
       Animated.spring(scaleAnim, {
         toValue: 1,
@@ -135,12 +135,11 @@ function SlideItem({
         useNativeDriver: true,
       }),
     ]).start();
-  }, []);
+  }, [item.key]);
 
   return (
     <View
       style={{
-        width,
         flex: 1,
         backgroundColor: item.bg,
         alignItems: "center",
@@ -235,34 +234,18 @@ export default function OnboardingScreen() {
   const { t } = useLanguage();
   const { setOnboarded } = useUserStore();
   const [currentIndex, setCurrentIndex] = useState(0);
-  const flatListRef = useRef<FlatList>(null);
-  const progressAnim = useRef(new Animated.Value(0)).current;
-
-  const onViewableItemsChanged = useRef(
-    ({ viewableItems }: { viewableItems: ViewToken[] }) => {
-      if (viewableItems.length > 0) {
-        const idx = viewableItems[0].index ?? 0;
-        setCurrentIndex(idx);
-        Animated.spring(progressAnim, {
-          toValue: idx,
-          friction: 8,
-          useNativeDriver: false,
-        }).start();
-      }
-    }
-  ).current;
-
-  const handleNext = () => {
-    if (currentIndex < SLIDES.length - 1) {
-      flatListRef.current?.scrollToIndex({ index: currentIndex + 1, animated: true });
-    } else {
-      handleGetStarted();
-    }
-  };
 
   const handleGetStarted = () => {
     setOnboarded();
     router.replace("/(tabs)/home");
+  };
+
+  const handleNext = () => {
+    if (currentIndex < SLIDES.length - 1) {
+      setCurrentIndex((i) => i + 1);
+    } else {
+      handleGetStarted();
+    }
   };
 
   const isLast = currentIndex === SLIDES.length - 1;
@@ -290,19 +273,9 @@ export default function OnboardingScreen() {
         </TouchableOpacity>
       </View>
 
-      <FlatList
-        ref={flatListRef}
-        data={SLIDES}
-        keyExtractor={(item) => item.key}
-        horizontal
-        pagingEnabled
-        showsHorizontalScrollIndicator={false}
-        bounces={false}
-        onViewableItemsChanged={onViewableItemsChanged}
-        viewabilityConfig={{ itemVisiblePercentThreshold: 50 }}
-        renderItem={({ item }) => <SlideItem item={item} t={t} />}
-        style={{ flex: 1 }}
-      />
+      <View style={{ flex: 1 }}>
+        <SlideItem item={currentSlide} t={t} />
+      </View>
 
       <View
         style={{
@@ -324,10 +297,7 @@ export default function OnboardingScreen() {
           {SLIDES.map((_, i) => {
             const isActive = i === currentIndex;
             return (
-              <TouchableOpacity
-                key={i}
-                onPress={() => flatListRef.current?.scrollToIndex({ index: i, animated: true })}
-              >
+              <TouchableOpacity key={i} onPress={() => setCurrentIndex(i)}>
                 <View
                   style={{
                     height: 6,
